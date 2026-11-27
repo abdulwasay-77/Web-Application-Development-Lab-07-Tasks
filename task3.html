@@ -1,38 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Task 3</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3</title>
 </head>
 <body>
-<div id="card" style="width:280px; padding:30px; border-radius:12px;
- border: 3px solid black; text-align:center; font-family:Arial;">
- <h2 id="cardName">Ali Ahmed</h2>
- <p id="cardRole">CS Student</p>
- <p id="cardMsg">Select a theme below</p>
-</div>
-<div style="margin-top:12px;">
- <button onclick="applyTheme('ocean')">🌊 Ocean</button>
- <button onclick="applyTheme('sunset')">🌅 Sunset</button>
- <button onclick="applyTheme('forest')">🌲 Forest</button>
- <button onclick="applyTheme('night')">🌙 Night</button>
- <button onclick="applyTheme('candy')">🍬 Candy</button>
-</div>
-<script>
-let themes = {
- ocean: { bg: "dodgerblue", text: "white", border: "navy" },
- sunset: { bg: "orange", text: "white", border: "orangered" },
- forest: { bg: "green", text: "white", border: "darkgreen" },
- night: { bg: "black", text: "white", border: "gray" },
- candy: { bg: "pink", text: "purple", border: "hotpink" }
-};
-function applyTheme(name) {
- let theme = themes[name];
- let card = document.getElementById("card");
- card.style.backgroundColor = theme.bg;
- card.style.color = theme.text;
- card.style.borderColor = theme.border;
- document.getElementById("cardMsg").innerText = "Active theme: " + name;
-}
-</script>
+    <div id="card" style="width:280px; padding:30px; border-radius:12px;
+        border: 3px solid black; text-align:center; font-family:Arial;">
+        <h2 id="cardName">Ali Ahmed</h2>
+        <p id="cardRole">CS Student</p>
+        <p id="cardMsg">Select a theme below</p>
+    </div>
+    <div style="margin-top:12px;">
+        <button onclick="applyTheme('ocean')">🌊 Ocean</button>
+        <button onclick="applyTheme('sunset')">🌅 Sunset</button>
+        <button onclick="applyTheme('forest')">🌲 Forest</button>
+        <button onclick="applyTheme('night')">🌙 Night</button>
+        <button onclick="applyTheme('candy')">🍬 Candy</button>
+    </div>
+    <script>
+        let themes = {
+            ocean: { bg: "dodgerblue", text: "white", border: "navy" },
+            sunset: { bg: "orange", text: "white", border: "orangered" },
+            forest: { bg: "green", text: "white", border: "darkgreen" },
+            night: { bg: "black", text: "white", border: "gray" },
+            candy: { bg: "pink", text: "purple", border: "hotpink" }
+        };
+        function applyTheme(name) {
+            let theme = themes[name];
+            let card = document.getElementById("card");
+            card.style.backgroundColor = theme.bg;
+            card.style.color = theme.text;
+            card.style.borderColor = theme.border;
+            document.getElementById("cardMsg").innerText = "Active theme: " + name;
+        }
+    </script>
 </body>
 </html>
