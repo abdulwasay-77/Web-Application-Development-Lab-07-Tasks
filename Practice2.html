@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let marks = [45, 72, 88, 51, 36, 90];
+        let curved = marks.map(m => m + 5);
+        console.log(curved);
+        let passed = marks.filter(m => m >= 50);
+        console.log(passed);
+        let total = marks.reduce((sum, m) => sum + m, 0);
+        console.log("Total:", total);
+    </script>
+</body>
+</html>
