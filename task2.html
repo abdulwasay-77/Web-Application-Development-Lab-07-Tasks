@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 2</title>
+</head>
+<body>
+<p>Open the browser console (F12) to see the output.</p>
+<script>
+let course = {
+ name: "Web Application Development",
+ code: "CS-371",
+ credits: 3,
+ instructor: "Dr. Saad",
+ students: 42,
+ describe: function() {
+ console.log(this.code + " | " + this.name + " | " + this.credits + " credits | Instructor: " + this.instructor + " | Students: " + this.students);
+ }
+};
+course.describe();
+course.students = 45;
+course.describe();
+</script>
+</body>
+</html>
