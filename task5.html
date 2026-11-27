@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task 5</title>
+<style>
+button {
+ width: 44px;
+ height: 44px;
+ margin: 3px;
+ background-color: gray;
+ color: white;
+ font-size: 18px;
+ border: none;
+ border-radius: 6px;
+ cursor: pointer;
+}
+button:hover {
+ background-color: silver;
+}
+</style>
+</head>
+<body>
+<div id="calc" style="width:220px; border:2px solid black; border-radius:10px;
+ padding:12px; background:darkslategray; font-family:Arial;">
+ <div id="display" style="background:black; color:lime; font-size:28px;
+ text-align:right; padding:10px; border-radius:6px; margin-bottom:10px;
+ min-height:44px; word-break:break-all;">0</div>
+ <div>
+ <button onclick="press('C')">C</button>
+ <button onclick="press('/')">÷</button>
+ <button onclick="press('*')">×</button>
+ <button onclick="press('-')">−</button>
+ </div>
+ <div>
+ <button onclick="press('7')">7</button>
+ <button onclick="press('8')">8</button>
+ <button onclick="press('9')">9</button>
+ <button onclick="press('+')">+</button>
+ </div>
+ <div>
+ <button onclick="press('4')">4</button>
+ <button onclick="press('5')">5</button>
+ <button onclick="press('6')">6</button>
+ <button onclick="press('=')">=</button>
+ </div>
+ <div>
+ <button onclick="press('1')">1</button>
+ <button onclick="press('2')">2</button>
+ <button onclick="press('3')">3</button>
+ <button onclick="press('.')">.</button>
+ </div>
+ <div>
+ <button onclick="press('0')">0</button>
+ </div>
+</div>
+<script>
+let expr = "";
+function press(key) {
+ if (key === "C") {
+ expr = "";
+ document.getElementById("display").innerText = "0";
+ } else if (key === "=") {
+ let result = eval(expr);
+ document.getElementById("display").innerText = result;
+ expr = String(result);
+ } else {
+ expr = expr + key;
+ document.getElementById("display").innerText = expr;
+ }
+}
+</script>
+</body>
+</html>
