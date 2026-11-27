@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Task 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1</title>
 </head>
 <body>
-<p>Open the browser console (F12) to see the output.</p>
-<script>
-let roster = ['Ali', 'Sara', 'Ahmed'];
-roster.push('Bilal');
-roster.push('Hina');
-console.log("After push x2:", roster);
-roster.pop();
-console.log("After pop:", roster);
-roster.unshift('Zara');
-console.log("After unshift:", roster);
-console.log("Final roster:");
-let number = 1;
-for (let name of roster) {
- console.log(number + ". " + name);
- number++;
-}
-</script>
+    <script>
+        let roster = ['Ali', 'Sara', 'Ahmed'];
+        roster.push('Bilal');
+        roster.push('Hina');
+        console.log("After push x2:", roster);
+        roster.pop();
+        console.log("After pop:", roster);
+        roster.unshift('Zara');
+        console.log("After unshift:", roster);
+        console.log("Final roster:");
+        let number = 1;
+        for (let name of roster) {
+            console.log(number + ". " + name);
+            number++;
+        }
+    </script>
 </body>
 </html>
